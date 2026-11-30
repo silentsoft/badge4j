@@ -1,3 +1,8 @@
+# 1.82.0 (30 Nov 2026)
+
+## Dependency Updates
+- [simpleicons4j v16.39.0](https://github.com/silentsoft/simpleicons4j/releases/tag/v16.39.0)
+
 # 1.81.0 (23 Nov 2026)
 
 ## Dependency Updates
